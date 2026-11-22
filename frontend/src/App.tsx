@@ -134,22 +134,25 @@ function HomePage() {
             <div className="mt-8 flex items-center gap-4 border-t border-[#cfc9b7] pt-5 text-sm font-semibold text-[#4d5c60]"><BadgeCheck className="h-5 w-5 text-[#49756a]" /> Call, tell us the problem, and follow the status in your account.</div>
           </div>
           <div className="relative min-h-[350px] lg:min-h-[440px]" aria-label="Prime Fleet workshop overview">
-            <div className="absolute inset-3 rounded-[1.8rem] bg-[#d9ad63] rotate-2" />
-            <div className="absolute inset-0 overflow-hidden rounded-[1.8rem] border-[8px] border-[#fbf8ef] bg-[#263b43] shadow-2xl">
-              <div className="absolute inset-0 bg-[linear-gradient(135deg,rgba(217,164,72,.14),transparent_40%),linear-gradient(0deg,#15242c_0%,transparent_52%)]" />
-              <div className="absolute inset-0 opacity-40" style={{ backgroundImage: 'linear-gradient(90deg,transparent 49.8%,rgba(240,230,204,.13) 50%,transparent 50.2%),linear-gradient(rgba(240,230,204,.1) 1px,transparent 1px)', backgroundSize: '90px 70px' }} />
-              <div className="absolute bottom-14 left-7 right-7 h-36 rounded-t-[55%] border-t-[5px] border-[#a4a498] bg-[#1d3039]">
-                <div className="absolute -top-14 left-[12%] h-14 w-[56%] rounded-t-[48%] border-x-4 border-t-4 border-[#d69a3a] bg-[#c9a15c]" />
-                <div className="absolute -top-8 left-[24%] h-9 w-[31%] rounded-t-full bg-[#243c45]" />
-                <div className="absolute -top-3 right-[15%] h-3 w-8 rounded bg-[#f6d17d]" />
-                <div className="absolute -bottom-6 left-[18%] h-14 w-14 rounded-full border-[8px] border-[#20262a] bg-[#b6b5aa]" />
-                <div className="absolute -bottom-6 right-[15%] h-14 w-14 rounded-full border-[8px] border-[#20262a] bg-[#b6b5aa]" />
-              </div>
-              <div className="absolute left-6 top-6 rounded-full border border-white/20 bg-[#172a31]/65 px-3 py-2 font-mono text-[9px] uppercase tracking-[.17em] text-[#ece8da]"><span className="mr-2 inline-block h-1.5 w-1.5 rounded-full bg-[#d69a3a]" /> Fleet-ready workshop</div>
-              <div className="absolute bottom-5 left-5 right-5 flex justify-between border-t border-white/20 pt-3 font-mono text-[9px] uppercase tracking-[.15em] text-[#c6d1c9]"><span>Rahim Yar Khan</span><span>Reliable by design</span></div>
-            </div>
-            <div className="absolute -bottom-5 -left-4 rounded-xl border border-[#d8d1c0] bg-[#fbf8ef] p-4 shadow-lg sm:left-[-2rem]"><div className="font-mono text-[9px] uppercase tracking-[.18em] text-[#8a6b3b]">One fleet. One clear plan.</div><div className="mt-1 font-display text-lg font-extrabold text-[#20313c]">Built around uptime.</div></div>
-          </div>
+  {/* tilted gold backdrop */}
+  <div className="absolute inset-3 rounded-[1.8rem] bg-[#d9ad63] rotate-2" />
+
+  {/* image frame */}
+  <div className="relative" aria-label="Prime Fleet workshop overview">
+  <div className="overflow-hidden rounded-[1.4rem] border-[2px] border-[#fbf8ef] shadow-2xl">
+    <img
+      src="https://res.cloudinary.com/qbaqzeez/image/upload/v1795325091/WhatsApp_Image_2026-11-22_at_10.13.04_AM.jpg"
+      alt="Prime Fleet workshop in Rahim Yar Khan"
+      className="block h-auto w-full"
+    />
+  </div>
+</div>
+  {/* floating card */}
+  {/* <div className="absolute -bottom-5 -left-4 rounded-xl border border-[#d8d1c0] bg-[#fbf8ef] p-4 shadow-lg sm:left-[-2rem]">
+    <div className="font-mono text-[9px] uppercase tracking-[.18em] text-[#8a6b3b]">One fleet. One clear plan.</div>
+    <div className="mt-1 font-display text-lg font-extrabold text-[#20313c]">Built around uptime.</div>
+  </div> */}
+</div>
         </div>
       </section>
       <section className="bg-[#20313c] text-[#f3eee1]"><div className="mx-auto grid max-w-7xl gap-6 px-5 py-8 sm:grid-cols-3">
