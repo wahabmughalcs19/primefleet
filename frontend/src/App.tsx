@@ -141,11 +141,11 @@ function HomePage() {
   <div className="relative" aria-label="Prime Fleet workshop overview">
   <div className="overflow-hidden rounded-[1.4rem] border-[2px] border-[#fbf8ef] shadow-2xl">
     <img
-      src="https://res.cloudinary.com/qbaqzeez/image/upload/v1795325091/WhatsApp_Image_2026-11-22_at_10.13.04_AM.jpg"
+      src="https://res.cloudinary.com/zrh89w0o/image/upload/f_auto,q_auto/WhatsApp_Image_2026-12-17_at_7.26.12_PM"
       alt="Prime Fleet workshop in Rahim Yar Khan"
       className="block h-auto w-full"
     />
-  </div>
+  </div> 
 </div>
   {/* floating card */}
   {/* <div className="absolute -bottom-5 -left-4 rounded-xl border border-[#d8d1c0] bg-[#fbf8ef] p-4 shadow-lg sm:left-[-2rem]">
